@@ -16,6 +16,6 @@ public final class LineComparisonProgram {
         Line firstLine = new Line(firstPoint, secondPoint);
 
         LOGGER.log(Level.INFO, "Welcome to Line Comparison Computation Program");
-        LOGGER.log(Level.INFO, "Length of line is: {0}", firstLine.length());
+        LOGGER.log(Level.INFO, "Computed line length is: {0}", firstLine.length());
     }
 }

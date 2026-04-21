@@ -11,6 +11,11 @@ public final class LineComparisonProgram {
     }
 
     public static void main(String[] args) {
+        Point firstPoint = new Point(2, 1);
+        Point secondPoint = new Point(5, 5);
+        Line firstLine = new Line(firstPoint, secondPoint);
+
         LOGGER.log(Level.INFO, "Welcome to Line Comparison Computation Program");
+        LOGGER.log(Level.INFO, "Length of line is: {0}", firstLine.length());
     }
 }

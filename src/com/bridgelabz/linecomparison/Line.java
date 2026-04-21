@@ -2,7 +2,7 @@ package com.bridgelabz.linecomparison;
 
 import java.util.Objects;
 
-public final class Line {
+public final class Line implements Comparable<Line> {
     private final Point startPoint;
     private final Point endPoint;
 
@@ -31,5 +31,10 @@ public final class Line {
     @Override
     public int hashCode() {
         return Objects.hash(length());
+    }
+
+    @Override
+    public int compareTo(Line otherLine) {
+        return Double.compare(length(), otherLine.length());
     }
 }
